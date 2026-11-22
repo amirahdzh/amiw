@@ -25,7 +25,7 @@ const offers: Offer[] = [
     eyebrow: "Employers",
     title: "Join your team",
     description:
-      "Software engineer for teams that use C#/.NET and TypeScript. I also bring Linux and cloud experience.",
+      "I build web applications with C#/.NET and TypeScript, and manage their deployment and operation on Linux.",
     cta: "Resume",
     href: RESUME_URL,
     updated: RESUME_UPDATED,
@@ -33,7 +33,7 @@ const offers: Offer[] = [
   {
     eyebrow: "Freelance clients",
     title: "Build something for you",
-    description: "I start by understanding what you need, then make it happen. First call is free.",
+    description: "From a website you can update yourself to a custom web app. I start with your needs and choose tools that fit. First call is free.",
     cta: "Book a call",
     dialog: true,
     note: { label: "How I work", to: "/work-with-me" },

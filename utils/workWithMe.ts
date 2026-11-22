@@ -260,6 +260,6 @@ export const faq: Faq[] = [
   {
     question: "Do you work with European clients? What about my data?",
     answer:
-      "Yes. I have experience building GDPR-compliance software, and I build with privacy in mind. When a project involves personal data, I sign a data-processing agreement. I'm not a lawyer, so please check your own legal obligations too.",
+      "Yes. I've spent a lot of time with GDPR, so privacy is part of how I build, not an afterthought. When a project involves personal data, I sign a data-processing agreement. I'm not a lawyer, so please check your own obligations too.",
   },
 ];

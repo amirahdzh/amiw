@@ -3,10 +3,12 @@
   <IndexProfesionalSection />
   <IndexProjectSection />
   <IndexTrackSection />
+  <IndexOtherSideSection />
   <IndexCollaborateSection />
 </template>
 
 <script setup lang="ts">
+import IndexOtherSideSection from "~/components/Index/OtherSideSection.vue";
 import { SITE, profiles } from "~/utils/site";
 
 usePageSeo({ title: SITE.title, description: SITE.description, path: "/" });

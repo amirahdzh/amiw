@@ -45,8 +45,8 @@ const focusClass =
           How I work
         </h1>
         <p class="mt-4 max-w-[48ch] text-lg leading-relaxed text-muted-foreground md:text-xl">
-          Websites for small businesses, and automation for repetitive work. I also have experience
-          building software for GDPR compliance.
+          Websites for small businesses, and automation for repetitive work. I've also worked
+          through GDPR on a software platform, so I build with privacy in mind.
         </p>
 
         <!-- The first thing to do on this page, in plain sight. -->
