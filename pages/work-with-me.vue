@@ -7,7 +7,7 @@ import { facts, steps, faq, languageCodes, timezone, termsUpdated } from "~/util
 usePageSeo({
   title: "How I work | Amiw",
   description:
-    "How Amiw works with freelance clients: websites for small businesses and workflow automation. A free first call, a written proposal, a contract, a kickoff and a handover.",
+    "How Amiw works with freelance clients: websites for small businesses and workflow automation. An email enquiry, a written proposal, a contract, a kickoff and a handover.",
 });
 
 // Which fact's "Why?" is open (-1 = none). One at a time.
@@ -51,15 +51,7 @@ const focusClass =
 
         <!-- The first thing to do on this page, in plain sight. -->
         <div class="mt-7">
-          <BookCallDialog>
-            <button
-              type="button"
-              class="btn-solid px-7 py-3.5 text-base focus-visible:ring-offset-background"
-            >
-              Book a free call
-              <Icon name="lucide:arrow-right" class="h-4 w-4" />
-            </button>
-          </BookCallDialog>
+          <a :href="`mailto:${CONTACT_EMAIL}`" class="btn-solid px-7 py-3.5 text-base focus-visible:ring-offset-background">Email me</a>
         </div>
 
         <!-- The things that reassure a client most, big and first. "Why?" opens
@@ -290,20 +282,11 @@ const focusClass =
         <div>
           <h2 class="font-mono text-xl font-bold text-foreground">Ready to talk?</h2>
           <p class="mt-2 max-w-[52ch] text-base leading-relaxed text-foreground">
-            The first call is free. Tell me what you want, any deadline and a rough budget. I
+            Email me with what you want, any deadline and a rough budget. I
             reply within one working day.
           </p>
         </div>
         <div class="flex flex-wrap gap-3">
-          <BookCallDialog>
-            <button
-              type="button"
-              class="btn-outline px-6 py-3 text-base focus-visible:ring-offset-[hsl(var(--blush-band))]"
-            >
-              Book a call
-              <Icon name="lucide:arrow-up-right" class="h-4 w-4" />
-            </button>
-          </BookCallDialog>
           <a
             :href="`mailto:${CONTACT_EMAIL}`"
             class="btn-outline px-6 py-3 text-base focus-visible:ring-offset-[hsl(var(--blush-band))]"

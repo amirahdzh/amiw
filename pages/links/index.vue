@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { resolveComponent } from "vue";
-import { places } from "~/utils/site";
+import { CONTACT_EMAIL, places } from "~/utils/site";
 
 usePageSeo({
   title: "Links | Amiw",
@@ -28,7 +28,7 @@ const links = [
   },
   {
     title: "Free website for you",
-    href: "https://wa.me/6282114643544?text=Hi%20Amiw!%20I'd%20like%20to%20request%20help%20building%20a%20website%20for%20my%20community.%20Could%20we%20discuss%20it?",
+    href: `mailto:${CONTACT_EMAIL}?subject=Community%20website`,
     internal: false,
     desc: "for selected communities working on open education",
     icon: "lucide:globe",

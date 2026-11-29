@@ -2,7 +2,7 @@
 // Change a step, a fact or an answer here.
 
 // The lowest price, for a simple one-page site. While it is empty the page
-// says every project is quoted after the first call.
+// says every project is quoted after discussing the scope by email.
 export const startingFrom = "";
 
 // The quiet label at the top of the homepage and of the work page (and the
@@ -23,8 +23,8 @@ export const termsUpdated = "2026-10-17";
 export const facts = [
   {
     value: "Free",
-    note: "first call, no commitment",
-    question: "Why is the first call free?",
+    note: "email enquiry, no commitment",
+    question: "Why is the email enquiry free?",
     reason:
       "You're probably in the middle of a problem, and I don't want you to spend a penny until you're convinced I'm the right person. If I'm not the right fit, you're free to walk away.",
   },
@@ -78,14 +78,14 @@ const sampleLink = (label: string, href: string) => (href ? { link: { label, hre
 
 export const steps: Step[] = [
   {
-    title: "Free intro call",
-    description: "We talk about what you need. No cost, no commitment.",
+    title: "Email enquiry",
+    description: "Email me about what you need. No cost, no commitment.",
     details: [
       {
         label: "What happens",
         text: "I listen first. You tell me what you need, and I ask questions until we both see the problem clearly.",
       },
-      { label: "Where", text: "A video call or a WhatsApp call, up to 30 minutes." },
+      { label: "Where", text: "By email." },
       {
         label: "You get",
         text: "A short written summary of what we agreed, by the next working day, in plain words.",
@@ -199,14 +199,14 @@ export const faq: Faq[] = [
     question: "What does it cost?",
     answer: `${
       startingFrom
-        ? `Projects start from ${startingFrom} for a simple one-page site. Everything else is quoted after the first call, based on what the project needs.`
-        : "Every project is quoted after the first call."
+        ? `Projects start from ${startingFrom} for a simple one-page site. Everything else is quoted after discussing the scope by email, based on what the project needs.`
+        : "Every project is quoted after discussing the scope by email."
     } You pay 50% to start and 50% at handover. Larger projects can use milestones.`,
   },
   {
     question: "How do I pay, and in what currency?",
     answer:
-      "I invoice in the currency we agree in the proposal, so the price doesn't move with exchange rates. I'm open to the payment method that works for you, such as bank transfer, Wise or PayPal. We can sort it out on the first call.",
+      "I invoice in the currency we agree in the proposal, so the price doesn't move with exchange rates. I'm open to the payment method that works for you, such as bank transfer, Wise or PayPal. We can sort it out by email.",
   },
   {
     question: "How long does it take?",

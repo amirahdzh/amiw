@@ -21,13 +21,6 @@ const innerJourney = [
     description: "I learned to surrender what's beyond me and found peace.",
     accentBg: "bg-honey",
   },
-
-  {
-    year: "2022",
-    title: "Reconnected with Faith",
-    description: "Returned quietly to my spiritual roots.",
-    accentBg: "bg-terracotta",
-  },
 ];
 
 const journeyItems = [

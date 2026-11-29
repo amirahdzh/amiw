@@ -1,17 +1,11 @@
 <script setup lang="ts">
-import { RESUME_URL, RESUME_UPDATED, formatMonth } from "~/utils/site";
+import { CONTACT_EMAIL } from "~/utils/site";
 
 interface Offer {
   eyebrow: string;
   title: string;
   description: string;
   cta: string;
-  // Where the button goes (leave out when `dialog` is set)
-  href?: string;
-  // The button opens the "Book a call" box instead of leaving the site
-  dialog?: boolean;
-  // "YYYY-MM-DD": shown under the button as "updated Oct 2026"
-  updated?: string;
   // Or a small link under the button, to a page on this site
   note?: { label: string; to: string };
 }
@@ -26,16 +20,13 @@ const offers: Offer[] = [
     title: "Join your team",
     description:
       "I build web applications with C#/.NET and TypeScript, and manage their deployment and operation on Linux.",
-    cta: "Resume",
-    href: RESUME_URL,
-    updated: RESUME_UPDATED,
+    cta: "Email about a role",
   },
   {
     eyebrow: "Freelance clients",
     title: "Build something for you",
-    description: "From a website you can update yourself to a custom web app. I start with your needs and choose tools that fit. First call is free.",
-    cta: "Book a call",
-    dialog: true,
+    description: "From a website you can update yourself to a custom web app. I start with your needs and choose tools that fit.",
+    cta: "Email about a project",
     note: { label: "How I work", to: "/work-with-me" },
   },
 ];
@@ -77,28 +68,14 @@ const buttonClass =
           </p>
 
           <div class="grid w-44 justify-items-center gap-1.5 justify-self-start md:justify-self-end">
-            <BookCallDialog v-if="offer.dialog">
-              <button type="button" :class="buttonClass">
-                {{ offer.cta }}
-                <Icon name="lucide:arrow-up-right" class="h-4 w-4" />
-              </button>
-            </BookCallDialog>
-            <a
-              v-else
-              :href="offer.href"
-              target="_blank"
-              rel="noopener noreferrer"
-              :class="buttonClass"
+            <a :href="`mailto:${CONTACT_EMAIL}`" :class="buttonClass"
             >
               {{ offer.cta }}
               <Icon name="lucide:arrow-up-right" class="h-4 w-4" />
             </a>
 
-            <span v-if="offer.updated" class="font-mono text-[12.5px] text-muted-foreground">
-              updated <time :datetime="offer.updated">{{ formatMonth(offer.updated) }}</time>
-            </span>
             <NuxtLink
-              v-else-if="offer.note"
+              v-if="offer.note"
               :to="offer.note.to"
               class="rounded font-mono text-[12.5px] font-bold text-foreground underline decoration-pink decoration-2 underline-offset-4 transition-colors hover:decoration-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-[hsl(var(--blush-band))] motion-reduce:transition-none"
             >

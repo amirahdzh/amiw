@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { RESUME_URL, RESUME_UPDATED, ILLUSTRATOR, formatMonth } from "~/utils/site";
+import { CONTACT_EMAIL, ILLUSTRATOR } from "~/utils/site";
 import { languageCodes, city, timezone } from "~/utils/workWithMe";
 
 // The diary side of this hero is archived in archive/diary/ (see its README).
@@ -66,31 +66,7 @@ const proLinks = [
           </p>
 
           <div class="mt-9 flex flex-wrap items-center gap-4">
-            <!-- Opens the "Book a call" box (components/BookCallDialog.vue). -->
-            <BookCallDialog>
-              <button
-                type="button"
-                class="btn-solid px-7 py-3.5 text-base focus-visible:ring-offset-background"
-              >
-                Book a free call
-                <Icon name="lucide:arrow-right" class="h-4 w-4" />
-              </button>
-            </BookCallDialog>
-            <!-- The date sits outside the link so it isn't underlined. -->
-            <span class="inline-flex items-center gap-1.5">
-              <a
-                :href="RESUME_URL"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="inline-flex items-center gap-2 rounded px-2 py-2.5 text-base font-medium text-primary underline decoration-pink decoration-2 underline-offset-[6px] transition-colors hover:decoration-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring motion-reduce:transition-none"
-              >
-                Resume
-                <Icon name="heroicons-outline:external-link" class="h-5 w-5" />
-              </a>
-              <span class="font-mono text-[13px] text-muted-foreground">
-                updated <time :datetime="RESUME_UPDATED">{{ formatMonth(RESUME_UPDATED) }}</time>
-              </span>
-            </span>
+            <a :href="`mailto:${CONTACT_EMAIL}`" class="btn-solid px-7 py-3.5 text-base focus-visible:ring-offset-background">Email me</a>
           </div>
         </div>
 

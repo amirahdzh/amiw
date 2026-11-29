@@ -29,23 +29,12 @@
               variant="default"
               class="bg-secondary hover:bg-secondary hover:text-primary border border-r-4 border-b-4 border-primary text-primary"
               as="a"
-              href="https://wa.me/6282114643544"
-              target="_blank"
+              :href="`mailto:${CONTACT_EMAIL}`"
             >
-              <Icon name="simple-icons:whatsapp" class="w-5 h-5" />
-              Contact Me
+              <Icon name="lucide:mail" class="w-5 h-5" />
+              Email me
             </Button>
 
-            <Button
-              variant="default"
-              class="bg-primary text-secondary"
-              as="a"
-              :href="RESUME_URL"
-              target="_blank"
-            >
-              <Icon name="heroicons-outline:external-link" class="w-4 h-4" />
-              Resume
-            </Button>
           </div>
           <div class="flex items-center gap-2 text-sm">
             <span class="block text-center">
@@ -104,7 +93,7 @@
 
 <script setup lang="ts">
 import { ref, onMounted, onBeforeUnmount } from "vue";
-import { RESUME_URL } from "~/utils/site";
+import { CONTACT_EMAIL } from "~/utils/site";
 
 const currentTime = ref("");
 let rafId: number | null = null;
