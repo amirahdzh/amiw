@@ -1,11 +1,9 @@
 <script setup lang="ts">
-import { CONTACT_EMAIL } from "~/utils/site";
 
 interface Offer {
   eyebrow: string;
   title: string;
   description: string;
-  cta: string;
   // Or a small link under the button, to a page on this site
   note?: { label: string; to: string };
 }
@@ -20,13 +18,11 @@ const offers: Offer[] = [
     title: "Join your team",
     description:
       "I build web applications with C#/.NET and TypeScript, and manage their deployment and operation on Linux.",
-    cta: "Email about a role",
   },
   {
     eyebrow: "Freelance clients",
     title: "Build something for you",
     description: "From a website you can update yourself to a custom web app. I start with your needs and choose tools that fit.",
-    cta: "Email about a project",
     note: { label: "How I work", to: "/work-with-me" },
   },
 ];
@@ -68,11 +64,7 @@ const buttonClass =
           </p>
 
           <div class="grid w-44 justify-items-center gap-1.5 justify-self-start md:justify-self-end">
-            <a :href="`mailto:${CONTACT_EMAIL}`" :class="buttonClass"
-            >
-              {{ offer.cta }}
-              <Icon name="lucide:arrow-up-right" class="h-4 w-4" />
-            </a>
+            <ContactButton :class="buttonClass" />
 
             <NuxtLink
               v-if="offer.note"

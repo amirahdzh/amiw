@@ -25,15 +25,7 @@
           </div>
 
           <div class="flex gap-4 justify-center w-full">
-            <Button
-              variant="default"
-              class="bg-secondary hover:bg-secondary hover:text-primary border border-r-4 border-b-4 border-primary text-primary"
-              as="a"
-              :href="`mailto:${CONTACT_EMAIL}`"
-            >
-              <Icon name="lucide:mail" class="w-5 h-5" />
-              Email me
-            </Button>
+            <ContactButton class="bg-secondary hover:bg-secondary hover:text-primary border border-r-4 border-b-4 border-primary text-primary" />
 
           </div>
           <div class="flex items-center gap-2 text-sm">
@@ -69,11 +61,7 @@
           ><span class="hover:underline bg-bloom">[join my community]</span></a
         >
 
-        <a
-          href="mailto:amirahdzh@gmail.com?subject=Pitch%20Your%20Idea"
-          target="_blank"
-          >&nbsp;<span class="hover:underline bg-bloom">[pitch your idea]</span>
-        </a>
+        <ContactButton class="rounded bg-bloom hover:underline" />
       </p>
     </section>
 
@@ -93,7 +81,6 @@
 
 <script setup lang="ts">
 import { ref, onMounted, onBeforeUnmount } from "vue";
-import { CONTACT_EMAIL } from "~/utils/site";
 
 const currentTime = ref("");
 let rafId: number | null = null;

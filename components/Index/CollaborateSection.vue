@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { CONTACT_EMAIL, COLLAB_VALUE, topics } from "~/utils/site";
+import { COLLAB_VALUE, topics } from "~/utils/site";
 
 // The homepage section for people who want to work on something together:
 // who Amiw is beyond client work (what she cares about, what she writes), and
@@ -44,13 +44,7 @@ const focusClass =
           >
             {{ COLLAB_VALUE }}
           </p>
-          <a
-            :href="`mailto:${CONTACT_EMAIL}`"
-            class="btn-outline mt-6 px-6 py-3 text-base focus-visible:ring-offset-background"
-          >
-            Say hello
-            <Icon name="lucide:arrow-up-right" class="h-4 w-4" />
-          </a>
+          <ContactButton class="btn-outline mt-6 px-6 py-3 text-base focus-visible:ring-offset-background" />
         </div>
 
         <div data-reveal class="md:border-l md:border-border md:pl-12">

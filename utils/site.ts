@@ -18,7 +18,7 @@ export const SITE = {
 // Where to find Amiw. One list, used by the top bar, the slim bar, the footer
 // and the links page, so they always show the same places in the same order.
 // Change a handle or the email here and everywhere follows.
-export const CONTACT_EMAIL = "amirahdzh@gmail.com";
+export const CONTACT_EMAIL = "hello@amiw.dev";
 // "2026-10-17" -> "Oct 2026". UTC on purpose, same reason as formatPostDate.
 export function formatMonth(date: string): string {
   return new Date(date).toLocaleDateString("en-US", {
@@ -53,7 +53,6 @@ export const places: Place[] = [
   { label: "GitHub", href: "https://github.com/amirahdzh", icon: "simple-icons:github", external: true, profile: true },
   { label: "Instagram", href: "https://instagram.com/amiw.dev", icon: "simple-icons:instagram", external: true, profile: true },
   { label: "Facebook", href: "https://facebook.com/amiw.dev", icon: "simple-icons:facebook", external: true, profile: true },
-  { label: "Email", href: `mailto:${CONTACT_EMAIL}`, icon: "lucide:mail", external: false },
 ];
 
 // Profiles that belong to the same person. They go into the page's hidden

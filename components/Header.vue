@@ -66,6 +66,7 @@ const widthClass = computed(() => navWidthClass(route.path));
           >
             <Icon :name="item.icon" class="h-[18px] w-[18px]" />
           </a>
+          <ContactButton class="rounded text-sm font-semibold hover:underline" :class="focusClass" />
         </div>
       </nav>
     </div>

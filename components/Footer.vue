@@ -64,6 +64,7 @@ const linkClass =
                   <span aria-hidden="true" class="text-amiw">↗</span>
                 </a>
               </li>
+              <li><ContactButton :class="linkClass" /></li>
             </ul>
           </div>
         </div>

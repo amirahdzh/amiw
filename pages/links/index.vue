@@ -85,6 +85,7 @@ const focusClass =
               <Icon :name="place.icon" class="h-6 w-6" />
             </a>
           </li>
+          <li><ContactButton class="rounded text-sm font-semibold hover:underline" :class="focusClass" /></li>
         </ul>
       </div>
 

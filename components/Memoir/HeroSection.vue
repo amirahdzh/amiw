@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { CONTACT_EMAIL, ILLUSTRATOR } from "~/utils/site";
+import { ILLUSTRATOR } from "~/utils/site";
 import { languageCodes, city, timezone } from "~/utils/workWithMe";
 
 // The diary side of this hero is archived in archive/diary/ (see its README).
@@ -66,7 +66,7 @@ const proLinks = [
           </p>
 
           <div class="mt-9 flex flex-wrap items-center gap-4">
-            <a :href="`mailto:${CONTACT_EMAIL}`" class="btn-solid px-7 py-3.5 text-base focus-visible:ring-offset-background">Email me</a>
+            <ContactButton class="btn-solid px-7 py-3.5 text-base focus-visible:ring-offset-background" />
           </div>
         </div>
 

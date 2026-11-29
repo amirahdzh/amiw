@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { resolveComponent } from "vue";
-import { CONTACT_EMAIL, formatMonth } from "~/utils/site";
+import { formatMonth } from "~/utils/site";
 import { projects } from "~/utils/projects";
 import { facts, steps, faq, languageCodes, timezone, termsUpdated } from "~/utils/workWithMe";
 
@@ -51,7 +51,7 @@ const focusClass =
 
         <!-- The first thing to do on this page, in plain sight. -->
         <div class="mt-7">
-          <a :href="`mailto:${CONTACT_EMAIL}`" class="btn-solid px-7 py-3.5 text-base focus-visible:ring-offset-background">Email me</a>
+          <ContactButton class="btn-solid px-7 py-3.5 text-base focus-visible:ring-offset-background" />
         </div>
 
         <!-- The things that reassure a client most, big and first. "Why?" opens
@@ -287,13 +287,7 @@ const focusClass =
           </p>
         </div>
         <div class="flex flex-wrap gap-3">
-          <a
-            :href="`mailto:${CONTACT_EMAIL}`"
-            class="btn-outline px-6 py-3 text-base focus-visible:ring-offset-[hsl(var(--blush-band))]"
-          >
-            Email me
-            <Icon name="lucide:arrow-up-right" class="h-4 w-4" />
-          </a>
+          <ContactButton class="btn-outline px-6 py-3 text-base focus-visible:ring-offset-[hsl(var(--blush-band))]" />
         </div>
       </div>
     </section>
